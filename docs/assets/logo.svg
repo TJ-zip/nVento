@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="nVento">
+  <title>nVento</title>
+  <defs>
+    <linearGradient id="nv" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A38B6D"/>
+      <stop offset="1" stop-color="#6F5B45"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="96" height="96" rx="24" fill="#F5F1EA"/>
+
+  <!-- crate / box silhouette -->
+  <path d="M24 34 L48 24 L72 34 L72 64 L48 74 L24 64 Z"
+        fill="none" stroke="url(#nv)" stroke-width="4"
+        stroke-linejoin="round"/>
+
+  <!-- the V, doubling as the downward tick into the crate -->
+  <path d="M35 40 L48 60 L61 40"
+        fill="none" stroke="url(#nv)" stroke-width="5"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- sound wave, for voice -->
+  <path d="M20 48 Q16 44 16 48 Q16 52 20 48" fill="#A38B6D"/>
+  <path d="M76 48 Q80 44 80 48 Q80 52 76 48" fill="#A38B6D"/>
+</svg>
